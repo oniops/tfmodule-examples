@@ -44,3 +44,4 @@ terraform.rc
 # planout
 
 .idea/
+/CLAUDE.local.md
